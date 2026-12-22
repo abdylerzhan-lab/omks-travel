@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://omkstravel.com/sitemap.xml
+Disallow: /
