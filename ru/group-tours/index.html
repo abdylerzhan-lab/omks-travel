@@ -556,6 +556,29 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   .js .rv{opacity:1;transform:none}
   .hero-down{display:none}
 }
+/* stage 2 */
+.hero-over{font:600 clamp(11.5px,1.2vw,13px)/1.5 var(--fh);letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;opacity:.95;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.hero-over span{margin:0 8px;opacity:.7}
+.hero h1.h1-one{display:block;font-size:clamp(34px,5.6vw,68px);font-weight:800;letter-spacing:-.025em;line-height:1.05;max-width:900px}
+.eb-cta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;font:500 14.5px/1.4 var(--fh);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.eb-cta b{background:var(--amber);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.eb-cta:hover{background:rgba(255,255,255,.24)}
+.perks{list-style:none;display:grid;gap:14px;grid-template-columns:1fr;margin:0 0 36px;padding:0}
+.perks li{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;font:500 15px/1.4 var(--fh)}
+.perks .ico{flex:0 0 28px;width:28px;height:28px;color:var(--teal-d)}
+@media (min-width:720px){.perks{grid-template-columns:1fr 1fr}}
+@media (min-width:1080px){.perks{grid-template-columns:repeat(4,1fr)}}
+.day-ph{display:grid;gap:8px;grid-template-columns:repeat(2,1fr);margin:4px 0 14px}
+.day-ph.n1{grid-template-columns:1fr}.day-ph.n3{grid-template-columns:repeat(3,1fr)}
+.day-ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-s)}
+@media (max-width:560px){.day-ph.n3{grid-template-columns:1fr 1fr}.day-ph.n3 img:first-child{grid-column:1/-1}}
+.cards3{display:grid;gap:16px;grid-template-columns:1fr;margin:18px 0}
+@media (min-width:720px){.cards3{grid-template-columns:repeat(3,1fr)}}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mcard img,.mcard .ph-box{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:flex;align-items:center;justify-content:center;border-radius:0}
+.mcard h3{font-size:17px;margin:14px 16px 4px}
+.mcard p{margin:0 16px 16px}
+.founder p{font-size:17.5px;line-height:1.75;margin-bottom:16px}
 </style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"ItemList","name":"Групповые туры по Кыргызстану 2027","itemListElement":[{"@type":"ListItem","position":1,"url":"https://omkstravel.com/ru/tours/nomads-trail/","name":"Тропа кочевника"},{"@type":"ListItem","position":2,"url":"https://omkstravel.com/ru/tours/legends-lakes/","name":"Легенды и озёра Кыргызстана"},{"@type":"ListItem","position":3,"url":"https://omkstravel.com/ru/tours/spring-colors/","name":"Весенние краски Кыргызстана"},{"@type":"ListItem","position":4,"url":"https://omkstravel.com/ru/tours/offroad-4x4/","name":"Внедорожная экспедиция 4×4"},{"@type":"ListItem","position":5,"url":"https://omkstravel.com/ru/tours/freeride/","name":"Экспедиция Фрирайд"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://omkstravel.com/ru/"},{"@type":"ListItem","position":2,"name":"Групповые туры","item":"https://omkstravel.com/ru/group-tours/"}]}]</script>
 </head>
@@ -577,15 +600,7 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 <div class="wrap phero-in"><nav class="crumbs" aria-label="Навигация"><a href="/omks-travel/ru/">Главная</a> <span>/</span> <span aria-current="page">Групповые туры</span></nav><p class="kicker kicker-l">Даты 2027</p><h1>Групповые туры по Кыргызстану</h1><p class="phero-lead">Присоединяйтесь к нашим путешествиям в небольших группах и откройте самые яркие места Кыргызстана с опытными местными гидами.</p></div>
 </section>
 <section class="sec"><div class="wrap">
-<form class="filters rv" id="tf" aria-label="Фильтр туров">
-<label><span>Месяц</span><select name="month"><option value="">Любой</option><option value="2">Февраль</option><option value="5">Май</option><option value="6">Июнь</option><option value="7">Июль</option><option value="8">Август</option><option value="9">Сентябрь</option><option value="10">Октябрь</option><option value="12">Декабрь</option></select></label>
-<label><span>Длительность</span><select name="days"><option value="">Любая</option><option value="0-7">До 7 дней</option><option value="8-9">8–9 дней</option><option value="10-99">10 дней и больше</option></select></label>
-<label><span>Цена от</span><select name="price"><option value="">Любая</option><option value="0-1200">до $1 200</option><option value="1200-1600">$1,200 – 1,600</option><option value="1600-9999">от $1 600</option></select></label>
-<label><span>Активность</span><select name="act"><option value="">Любая</option><option value="culture">Культура и природа</option><option value="horse-riding">Конные прогулки</option><option value="trekking">Треккинг</option><option value="off-road">Off-road 4×4</option><option value="freeride">Фрирайд</option></select></label>
-<label><span>Наличие мест</span><select name="avail" disabled title="TBD"><option>По запросу</option></select></label>
-<button class="btn btn-line btn-sm" type="reset">Сбросить</button>
-</form>
-<p class="small tf-count" id="tf-count" aria-live="polite"></p>
+<ul class="perks rv"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.8.2 5 2 5 5"/></svg><span>Маленькие группы — до 12 человек</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg><span>Встреча и проводы в аэропорту</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20v-6l9-7 9 7v6z"/><path d="M10 20v-4h4v4"/></svg><span>Отели 4★, проверенные юрточные лагеря и гостевые дома</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15l2-6h14l2 6v4H3z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg><span>Комфортабельный транспорт: Mercedes-Benz Sprinter и Toyota Sequoia</span></li></ul>
 <div class="tgrid" id="tgrid"><article class="tcard rv" data-months="7 8 9" data-days="10" data-price="1430" data-act="culture horse-riding trekking">
 <a class="tcard-ph" href="/omks-travel/ru/tours/nomads-trail/" tabindex="-1" aria-hidden="true"><img src="/omks-travel/img/tour-nomads-trail-800.webp" srcset="/omks-travel/img/tour-nomads-trail-800.webp 800w, /omks-travel/img/tour-nomads-trail-1600.webp 1600w" sizes="(min-width: 1080px) 33vw, (min-width: 720px) 50vw, 100vw" alt="" width="800" height="1000" loading="lazy" decoding="async"><span class="price"><small>от</small>$1 430</span></a>
 <div class="tcard-b">
@@ -637,7 +652,6 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 <a class="btn btn-line btn-sm" href="/omks-travel/ru/tours/freeride/">Смотреть тур →</a>
 </div>
 </article></div>
-<p class="tf-empty" id="tf-empty" hidden>Под эти фильтры туров нет. Попробуйте другой месяц — или спросите об индивидуальном туре.</p>
 </div></section>
 <section class="cta" style="--bg:url('/omks-travel/img/private-1600.webp')"><div class="shade"></div><div class="wrap cta-in rv">
 <h2>Не подходят даты?</h2>
@@ -647,10 +661,10 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 </main>
 <footer class="ftr">
 <div class="wrap ftr-in">
-<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Откройте Кыргызстан. Больше, чем путешествие.</p><p>Официальный туроператор в Кыргызстане с 2019 года.</p></div>
+<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Откройте Кыргызстан. Больше, чем путешествие.</p><p>Локальный туроператор в Кыргызстане с 2019 года.</p></div>
 <div class="ftr-col"><b>Разделы</b><a href="/omks-travel/ru/">Главная</a><a href="/omks-travel/ru/group-tours/">Групповые</a><a href="/omks-travel/ru/private-tours/">Индивидуальные</a><a href="/omks-travel/ru/destinations/">Места</a><a href="/omks-travel/ru/adventures/">Приключения</a><a href="/omks-travel/ru/about/">О нас</a><a href="/omks-travel/ru/journal/">Журнал</a></div>
 <div class="ftr-col"><b>Групповые туры 2027</b><a href="/omks-travel/ru/tours/nomads-trail/">Тропа кочевника</a><a href="/omks-travel/ru/tours/legends-lakes/">Легенды и озёра Кыргызстана</a><a href="/omks-travel/ru/tours/spring-colors/">Весенние краски Кыргызстана</a><a href="/omks-travel/ru/tours/offroad-4x4/">Внедорожная экспедиция 4×4</a><a href="/omks-travel/ru/tours/freeride/">Экспедиция Фрирайд</a></div>
-<div class="ftr-col"><b>Контакты</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>Instagram <span class="tbd">@…</span></span><span>Бишкек, Кыргызстан</span></div>
+<div class="ftr-col"><b>Контакты</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>ул. Анкара, 223, Бишкек, Кыргызстан</span><span class="small">ОсОО «ОМКС Тревел» · ИНН 01912202210204</span></div>
 </div>
 <div class="wrap ftr-legal">
 <span>© 2027 OMKS Travel. Все права защищены.</span>
@@ -677,7 +691,7 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   }
 
   // hero video: small file on phones, none if the user saves data or prefers less motion
-  var v = $('.hero-v')
+  var v = $('video.hero-v')
   if (v) {
     var saveData = navigator.connection && navigator.connection.saveData
     if (!saveData && !still) {

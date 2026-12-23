@@ -556,8 +556,31 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   .js .rv{opacity:1;transform:none}
   .hero-down{display:none}
 }
+/* stage 2 */
+.hero-over{font:600 clamp(11.5px,1.2vw,13px)/1.5 var(--fh);letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;opacity:.95;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.hero-over span{margin:0 8px;opacity:.7}
+.hero h1.h1-one{display:block;font-size:clamp(34px,5.6vw,68px);font-weight:800;letter-spacing:-.025em;line-height:1.05;max-width:900px}
+.eb-cta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;font:500 14.5px/1.4 var(--fh);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.eb-cta b{background:var(--amber);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.eb-cta:hover{background:rgba(255,255,255,.24)}
+.perks{list-style:none;display:grid;gap:14px;grid-template-columns:1fr;margin:0 0 36px;padding:0}
+.perks li{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;font:500 15px/1.4 var(--fh)}
+.perks .ico{flex:0 0 28px;width:28px;height:28px;color:var(--teal-d)}
+@media (min-width:720px){.perks{grid-template-columns:1fr 1fr}}
+@media (min-width:1080px){.perks{grid-template-columns:repeat(4,1fr)}}
+.day-ph{display:grid;gap:8px;grid-template-columns:repeat(2,1fr);margin:4px 0 14px}
+.day-ph.n1{grid-template-columns:1fr}.day-ph.n3{grid-template-columns:repeat(3,1fr)}
+.day-ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-s)}
+@media (max-width:560px){.day-ph.n3{grid-template-columns:1fr 1fr}.day-ph.n3 img:first-child{grid-column:1/-1}}
+.cards3{display:grid;gap:16px;grid-template-columns:1fr;margin:18px 0}
+@media (min-width:720px){.cards3{grid-template-columns:repeat(3,1fr)}}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mcard img,.mcard .ph-box{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:flex;align-items:center;justify-content:center;border-radius:0}
+.mcard h3{font-size:17px;margin:14px 16px 4px}
+.mcard p{margin:0 16px 16px}
+.founder p{font-size:17.5px;line-height:1.75;margin-bottom:16px}
 </style>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TouristDestination","name":"Озеро Сон-Куль","description":"Широкое высокогорное озеро в Нарынской области. Летом, с июня по сентябрь, на его берегах пасут скот и живут в юртах.","url":"https://omkstravel.com/ru/destinations/song-kul/","image":"https://omkstravel.com/img/dest-song-kul-1600.webp","geo":{"@type":"GeoCoordinates","latitude":41.83,"longitude":75.15}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Почувствую ли я высоту на 3016 м?","acceptedAnswer":{"@type":"Answer","text":"Некоторые в первую ночь отмечают лёгкую головную боль или беспокойный сон. Ходите медленно, пейте воду и не пейте алкоголь. В маршрутах с Сон-Кулем обычно сначала идут остановки пониже, это помогает."}},{"@type":"Question","name":"Где ночуют и есть ли связь?","acceptedAnswer":{"@type":"Answer","text":"В юртовых лагерях, на кроватях или матрасах, одеяла выдают. Мобильная связь нестабильна или отсутствует, электричество ограничено, часто от солнечных панелей. Возьмите powerbank."}},{"@type":"Question","name":"Можно ли приехать зимой?","acceptedAnswer":{"@type":"Answer","text":"В обычном формате нет. Снег закрывает перевалы на большую часть года, лагеря не работают. Планируйте поездку на июнь — сентябрь."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://omkstravel.com/ru/"},{"@type":"ListItem","position":2,"name":"Места","item":"https://omkstravel.com/ru/destinations/"},{"@type":"ListItem","position":3,"name":"Озеро Сон-Куль","item":"https://omkstravel.com/ru/destinations/song-kul/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TouristDestination","name":"Озеро Сон-Куль","description":"Широкое высокогорное озеро в Нарынской области. Летом, с июня по сентябрь, на его берегах пасут скот и живут в юртах.","url":"https://omkstravel.com/ru/destinations/song-kul/","image":"https://omkstravel.com/img/dest-song-kul-1600.webp","geo":{"@type":"GeoCoordinates","latitude":41.83,"longitude":75.15}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Почувствую ли я высоту на 3016 м?","acceptedAnswer":{"@type":"Answer","text":"Некоторые в первую ночь отмечают лёгкую головную боль или беспокойный сон. Ходите медленно, пейте воду и не пейте алкоголь. В маршрутах с Сон-Кулем обычно сначала идут остановки пониже, это помогает."}},{"@type":"Question","name":"Где ночуют и есть ли связь?","acceptedAnswer":{"@type":"Answer","text":"В юрточных лагерях, на кроватях или матрасах, одеяла выдают. Мобильная связь нестабильна или отсутствует, электричество ограничено, часто от солнечных панелей. Возьмите powerbank."}},{"@type":"Question","name":"Можно ли приехать зимой?","acceptedAnswer":{"@type":"Answer","text":"В обычном формате нет. Снег закрывает перевалы на большую часть года, лагеря не работают. Планируйте поездку на июнь — сентябрь."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://omkstravel.com/ru/"},{"@type":"ListItem","position":2,"name":"Места","item":"https://omkstravel.com/ru/destinations/"},{"@type":"ListItem","position":3,"name":"Озеро Сон-Куль","item":"https://omkstravel.com/ru/destinations/song-kul/"}]}]</script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
@@ -579,14 +602,14 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 <section class="facts-bar"><div class="wrap facts-in"><div><small>Высота</small><b>3016 м</b></div><div><small>Регион</small><b>Нарынская область</b></div><div><small>От Бишкека</small><b>Целый день пути на машине</b></div><div><small>Лучший сезон</small><b>Июнь — сентябрь</b></div></div></section>
 <div class="wrap tp-body">
 <div class="tp-main">
-<section class="tp-sec"><div class="shead rv"><p class="kicker">Обзор</p><h2>Озеро Сон-Куль</h2></div><p class="lead">Сон-Куль — большое горное озеро на высоте 3016 метров в Нарынской области, в чаше открытых лугов. Здесь нет деревьев и почти нет построек. Горизонт широкий, небо огромное, а свет над холодной даже в июле водой меняется каждый час.</p><p class="lead">Летом на окрестных джайлоо (летних пастбищах) живут семьи чабанов: они ставят юрты и поднимают из долин лошадей, овец и коров. Гости останавливаются в юртовых лагерях, едят то, что готовят хозяева, и проводят день верхом или пешком. Зимой район засыпает снегом и остаётся пустым.</p></section>
+<section class="tp-sec"><div class="shead rv"><p class="kicker">Обзор</p><h2>Озеро Сон-Куль</h2></div><p class="lead">Сон-Куль — большое горное озеро на высоте 3016 метров в Нарынской области, в чаше открытых лугов. Здесь нет деревьев и почти нет построек. Горизонт широкий, небо огромное, а свет над холодной даже в июле водой меняется каждый час.</p><p class="lead">Летом на окрестных джайлоо (летних пастбищах) живут семьи чабанов: они ставят юрты и поднимают из долин лошадей, овец и коров. Гости останавливаются в юрточных лагерях, едят то, что готовят хозяева, и проводят день верхом или пешком. Зимой район засыпает снегом и остаётся пустым.</p></section>
 <section class="tp-sec"><div class="shead rv"><p class="kicker">Чем заняться</p><h2>Что делать</h2></div><ul class="checks cols2"><li>Верховая езда вдоль берега и по пастбищам</li><li>Ночёвка в юрте у семьи чабанов</li><li>Короткие прогулки на гребни над озером</li><li>Вечер в семье: еда, музыка, рассказы</li><li>Звёзды вдали от городских огней</li></ul></section>
 <section class="tp-sec"><div class="shead rv"><p class="kicker">Как добраться</p><h2>Дорога</h2></div><p>Из Бишкека дорога идёт через Кочкор, затем по горной дороге к озеру. Большая часть пути с асфальтом или грейдером, но последний подъём крутой и не подходит для низких машин; мы едем на внедорожниках. Пропуск не требуется.</p></section>
 
-<section class="tp-sec"><div class="shead rv"><p class="kicker">FAQ</p><h2>Полезно знать</h2></div><div class="faq"><details class="rv"><summary>Почувствую ли я высоту на 3016 м?</summary><div><p>Некоторые в первую ночь отмечают лёгкую головную боль или беспокойный сон. Ходите медленно, пейте воду и не пейте алкоголь. В маршрутах с Сон-Кулем обычно сначала идут остановки пониже, это помогает.</p></div></details><details class="rv"><summary>Где ночуют и есть ли связь?</summary><div><p>В юртовых лагерях, на кроватях или матрасах, одеяла выдают. Мобильная связь нестабильна или отсутствует, электричество ограничено, часто от солнечных панелей. Возьмите powerbank.</p></div></details><details class="rv"><summary>Можно ли приехать зимой?</summary><div><p>В обычном формате нет. Снег закрывает перевалы на большую часть года, лагеря не работают. Планируйте поездку на июнь — сентябрь.</p></div></details></div></section>
+<section class="tp-sec"><div class="shead rv"><p class="kicker">FAQ</p><h2>Полезно знать</h2></div><div class="faq"><details class="rv"><summary>Почувствую ли я высоту на 3016 м?</summary><div><p>Некоторые в первую ночь отмечают лёгкую головную боль или беспокойный сон. Ходите медленно, пейте воду и не пейте алкоголь. В маршрутах с Сон-Кулем обычно сначала идут остановки пониже, это помогает.</p></div></details><details class="rv"><summary>Где ночуют и есть ли связь?</summary><div><p>В юрточных лагерях, на кроватях или матрасах, одеяла выдают. Мобильная связь нестабильна или отсутствует, электричество ограничено, часто от солнечных панелей. Возьмите powerbank.</p></div></details><details class="rv"><summary>Можно ли приехать зимой?</summary><div><p>В обычном формате нет. Снег закрывает перевалы на большую часть года, лагеря не работают. Планируйте поездку на июнь — сентябрь.</p></div></details></div></section>
 </div>
 <aside class="tp-side">
-<div class="box"><h3>Лучшее время</h3><p>Дороги и юртовые лагеря обычно работают с июня по сентябрь. Теплее всего в июле и августе, но ночи прохладные в любое лето, нередко около нуля. С поздней осени до весны перевалы, как правило, закрыты снегом.</p></div>
+<div class="box"><h3>Лучшее время</h3><p>Дороги и юрточные лагеря обычно работают с июня по сентябрь. Теплее всего в июле и августе, но ночи прохладные в любое лето, нередко около нуля. С поздней осени до весны перевалы, как правило, закрыты снегом.</p></div>
 <div class="box map"><h3>На карте</h3><iframe title="Озеро Сон-Куль" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=74.80000000000001,41.629999999999995,75.5,42.03&amp;layer=mapnik&amp;marker=41.83,75.15"></iframe><a class="small" href="https://www.openstreetmap.org/?mlat=41.83&amp;mlon=75.15#map=10/41.83/75.15" target="_blank" rel="noopener">Открыть карту ↗</a></div>
 <div class="box"><h3>Спланировать поездку</h3><p class="small">Можем включить Озеро Сон-Куль в индивидуальный маршрут на ваши даты.</p><a class="btn btn-teal" href="/omks-travel/ru/private-tours/#request">Спланировать</a></div>
 </aside>
@@ -630,10 +653,10 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 </main>
 <footer class="ftr">
 <div class="wrap ftr-in">
-<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Откройте Кыргызстан. Больше, чем путешествие.</p><p>Официальный туроператор в Кыргызстане с 2019 года.</p></div>
+<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Откройте Кыргызстан. Больше, чем путешествие.</p><p>Локальный туроператор в Кыргызстане с 2019 года.</p></div>
 <div class="ftr-col"><b>Разделы</b><a href="/omks-travel/ru/">Главная</a><a href="/omks-travel/ru/group-tours/">Групповые</a><a href="/omks-travel/ru/private-tours/">Индивидуальные</a><a href="/omks-travel/ru/destinations/">Места</a><a href="/omks-travel/ru/adventures/">Приключения</a><a href="/omks-travel/ru/about/">О нас</a><a href="/omks-travel/ru/journal/">Журнал</a></div>
 <div class="ftr-col"><b>Групповые туры 2027</b><a href="/omks-travel/ru/tours/nomads-trail/">Тропа кочевника</a><a href="/omks-travel/ru/tours/legends-lakes/">Легенды и озёра Кыргызстана</a><a href="/omks-travel/ru/tours/spring-colors/">Весенние краски Кыргызстана</a><a href="/omks-travel/ru/tours/offroad-4x4/">Внедорожная экспедиция 4×4</a><a href="/omks-travel/ru/tours/freeride/">Экспедиция Фрирайд</a></div>
-<div class="ftr-col"><b>Контакты</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>Instagram <span class="tbd">@…</span></span><span>Бишкек, Кыргызстан</span></div>
+<div class="ftr-col"><b>Контакты</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>ул. Анкара, 223, Бишкек, Кыргызстан</span><span class="small">ОсОО «ОМКС Тревел» · ИНН 01912202210204</span></div>
 </div>
 <div class="wrap ftr-legal">
 <span>© 2027 OMKS Travel. Все права защищены.</span>
@@ -660,7 +683,7 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   }
 
   // hero video: small file on phones, none if the user saves data or prefers less motion
-  var v = $('.hero-v')
+  var v = $('video.hero-v')
   if (v) {
     var saveData = navigator.connection && navigator.connection.saveData
     if (!saveData && !still) {

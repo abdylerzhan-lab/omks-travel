@@ -556,6 +556,29 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   .js .rv{opacity:1;transform:none}
   .hero-down{display:none}
 }
+/* stage 2 */
+.hero-over{font:600 clamp(11.5px,1.2vw,13px)/1.5 var(--fh);letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;opacity:.95;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.hero-over span{margin:0 8px;opacity:.7}
+.hero h1.h1-one{display:block;font-size:clamp(34px,5.6vw,68px);font-weight:800;letter-spacing:-.025em;line-height:1.05;max-width:900px}
+.eb-cta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;font:500 14.5px/1.4 var(--fh);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.eb-cta b{background:var(--amber);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.eb-cta:hover{background:rgba(255,255,255,.24)}
+.perks{list-style:none;display:grid;gap:14px;grid-template-columns:1fr;margin:0 0 36px;padding:0}
+.perks li{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;font:500 15px/1.4 var(--fh)}
+.perks .ico{flex:0 0 28px;width:28px;height:28px;color:var(--teal-d)}
+@media (min-width:720px){.perks{grid-template-columns:1fr 1fr}}
+@media (min-width:1080px){.perks{grid-template-columns:repeat(4,1fr)}}
+.day-ph{display:grid;gap:8px;grid-template-columns:repeat(2,1fr);margin:4px 0 14px}
+.day-ph.n1{grid-template-columns:1fr}.day-ph.n3{grid-template-columns:repeat(3,1fr)}
+.day-ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-s)}
+@media (max-width:560px){.day-ph.n3{grid-template-columns:1fr 1fr}.day-ph.n3 img:first-child{grid-column:1/-1}}
+.cards3{display:grid;gap:16px;grid-template-columns:1fr;margin:18px 0}
+@media (min-width:720px){.cards3{grid-template-columns:repeat(3,1fr)}}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mcard img,.mcard .ph-box{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:flex;align-items:center;justify-content:center;border-radius:0}
+.mcard h3{font-size:17px;margin:14px 16px 4px}
+.mcard p{margin:0 16px 16px}
+.founder p{font-size:17.5px;line-height:1.75;margin-bottom:16px}
 </style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"TouristDestination","name":"Ala-Archa National Park","description":"A mountain gorge about 40 km south of Bishkek, with trails to waterfalls, glaciers and high huts. The easiest way into the Tian Shan.","url":"https://omkstravel.com/destinations/ala-archa/","image":"https://omkstravel.com/img/dest-ala-archa-1600.webp","geo":{"@type":"GeoCoordinates","latitude":42.58,"longitude":74.48}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I visit Ala-Archa as a day trip from Bishkek?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is about an hour by road, and a full day allows a good hike. Private day trips are available on request."}},{"@type":"Question","name":"Will I feel the altitude?","acceptedAnswer":{"@type":"Answer","text":"On the lower trails, most people will not. Higher up, near the glacier and huts, the air is thinner, so go slowly and turn back if you feel unwell."}},{"@type":"Question","name":"Is there mobile signal in the park?","acceptedAnswer":{"@type":"Answer","text":"Coverage is available near the entrance and weakens as you go deeper into the valley. Download an offline map before you set out."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://omkstravel.com/"},{"@type":"ListItem","position":2,"name":"Destinations","item":"https://omkstravel.com/destinations/"},{"@type":"ListItem","position":3,"name":"Ala-Archa National Park","item":"https://omkstravel.com/destinations/ala-archa/"}]}]</script>
 </head>
@@ -600,10 +623,10 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 </main>
 <footer class="ftr">
 <div class="wrap ftr-in">
-<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Discover Kyrgyzstan. Experience Beyond Ordinary.</p><p>Official tour operator in Kyrgyzstan since 2019.</p></div>
+<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Discover Kyrgyzstan. Experience Beyond Ordinary.</p><p>Local tour operator in Kyrgyzstan since 2019.</p></div>
 <div class="ftr-col"><b>Explore</b><a href="/omks-travel/">Home</a><a href="/omks-travel/group-tours/">Group Tours</a><a href="/omks-travel/private-tours/">Private Tours</a><a href="/omks-travel/destinations/">Destinations</a><a href="/omks-travel/adventures/">Adventures</a><a href="/omks-travel/about/">About</a><a href="/omks-travel/journal/">Journal</a></div>
 <div class="ftr-col"><b>Group tours 2027</b><a href="/omks-travel/tours/nomads-trail/">The Nomad's Trail</a><a href="/omks-travel/tours/legends-lakes/">Legends &amp; Lakes of Kyrgyzstan</a><a href="/omks-travel/tours/spring-colors/">Spring Colors of Kyrgyzstan</a><a href="/omks-travel/tours/offroad-4x4/">4×4 Off-Road Expedition</a><a href="/omks-travel/tours/freeride/">Expedition Freeride</a></div>
-<div class="ftr-col"><b>Contact</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>Instagram <span class="tbd">@…</span></span><span>Bishkek, Kyrgyzstan</span></div>
+<div class="ftr-col"><b>Contact</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>223 Ankara St, Bishkek, Kyrgyzstan</span><span class="small">LLC “OMKS Travel” · TIN 01912202210204</span></div>
 </div>
 <div class="wrap ftr-legal">
 <span>© 2027 OMKS Travel. All Rights Reserved.</span>
@@ -630,7 +653,7 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   }
 
   // hero video: small file on phones, none if the user saves data or prefers less motion
-  var v = $('.hero-v')
+  var v = $('video.hero-v')
   if (v) {
     var saveData = navigator.connection && navigator.connection.saveData
     if (!saveData && !still) {

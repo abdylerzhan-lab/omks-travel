@@ -556,6 +556,29 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   .js .rv{opacity:1;transform:none}
   .hero-down{display:none}
 }
+/* stage 2 */
+.hero-over{font:600 clamp(11.5px,1.2vw,13px)/1.5 var(--fh);letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;opacity:.95;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.hero-over span{margin:0 8px;opacity:.7}
+.hero h1.h1-one{display:block;font-size:clamp(34px,5.6vw,68px);font-weight:800;letter-spacing:-.025em;line-height:1.05;max-width:900px}
+.eb-cta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;font:500 14.5px/1.4 var(--fh);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.eb-cta b{background:var(--amber);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.eb-cta:hover{background:rgba(255,255,255,.24)}
+.perks{list-style:none;display:grid;gap:14px;grid-template-columns:1fr;margin:0 0 36px;padding:0}
+.perks li{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;font:500 15px/1.4 var(--fh)}
+.perks .ico{flex:0 0 28px;width:28px;height:28px;color:var(--teal-d)}
+@media (min-width:720px){.perks{grid-template-columns:1fr 1fr}}
+@media (min-width:1080px){.perks{grid-template-columns:repeat(4,1fr)}}
+.day-ph{display:grid;gap:8px;grid-template-columns:repeat(2,1fr);margin:4px 0 14px}
+.day-ph.n1{grid-template-columns:1fr}.day-ph.n3{grid-template-columns:repeat(3,1fr)}
+.day-ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-s)}
+@media (max-width:560px){.day-ph.n3{grid-template-columns:1fr 1fr}.day-ph.n3 img:first-child{grid-column:1/-1}}
+.cards3{display:grid;gap:16px;grid-template-columns:1fr;margin:18px 0}
+@media (min-width:720px){.cards3{grid-template-columns:repeat(3,1fr)}}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mcard img,.mcard .ph-box{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:flex;align-items:center;justify-content:center;border-radius:0}
+.mcard h3{font-size:17px;margin:14px 16px 4px}
+.mcard p{margin:0 16px 16px}
+.founder p{font-size:17.5px;line-height:1.75;margin-bottom:16px}
 </style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"ContactPage","name":"OMKS Travel","url":"https://omkstravel.com/ru/contact/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://omkstravel.com/ru/"},{"@type":"ListItem","position":2,"name":"Контакты","item":"https://omkstravel.com/ru/contact/"}]}]</script>
 </head>
@@ -581,14 +604,15 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 <div class="shead rv"><p class="kicker">Связаться</p><h2>Отвечаем в течение дня</h2></div>
 <ul class="clist">
 <li><a href="https://wa.me/996551911912" target="_blank" rel="noopener"><small>WhatsApp</small>+996 551 911 912</a></li>
-<li><a href="tel:+996551911912"><small>Телефон</small>+996 551 911 912</a></li>
+<li><a href="tel:+996551911912"><small>Звонки</small>+996 551 911 912</a></li>
 <li><a href="mailto:omks.travel1@gmail.com"><small>Email</small>omks.travel1@gmail.com</a></li>
-<li><span><small>Instagram</small><span class="tbd">@…</span></span></li>
-<li><span><small>Офис</small>Бишкек, Кыргызстан <span class="tbd">адрес</span></span></li>
+
+<li><span><small>Офис</small>ул. Анкара, 223, Бишкек, Кыргызстан</span></li>
+<li><span><small>Компания</small>ОсОО «ОМКС Тревел» · ИНН 01912202210204</span></li>
 </ul>
 </div>
 <form class="form rv" id="contact-form" data-kind="Запрос" data-phone="996551911912" data-email="omks.travel1@gmail.com" novalidate>
-<div class="fgrid"><label class=""><span>Имя и фамилия <i aria-hidden="true">*</i></span><input name="name" type="text" required autocomplete="name"></label><label class=""><span>Email <i aria-hidden="true">*</i></span><input name="email" type="email" required autocomplete="email"></label><label class=""><span>Страна</span><input name="country" type="text" autocomplete="country-name"></label><label class=""><span>Какой тур</span><select name="tour"><option>Тропа кочевника</option><option>Легенды и озёра Кыргызстана</option><option>Весенние краски Кыргызстана</option><option>Внедорожная экспедиция 4×4</option><option>Экспедиция Фрирайд</option><option>Индивидуальный тур</option><option>Пока не знаю</option></select></label><label class=""><span>Даты поездки</span><input name="dates" type="text"></label><label class=""><span>Сколько путешественников</span><input name="people" type="number" placeholder="2" min="1" inputmode="numeric"></label><label class="wide"><span>Дополнительно</span><textarea name="msg" rows="4"></textarea></label></div>
+<div class="fgrid"><label class=""><span>Имя и фамилия <i aria-hidden="true">*</i></span><input name="name" type="text" required autocomplete="name"></label><label class=""><span>Номер WhatsApp <i aria-hidden="true">*</i></span><input name="whatsapp" type="tel" required autocomplete="tel" placeholder="+"></label><label class=""><span>Email (по желанию)</span><input name="email" type="email" autocomplete="email"></label><label class=""><span>Страна</span><input name="country" type="text" autocomplete="country-name"></label><label class=""><span>Какой тур</span><select name="tour"><option>Тропа кочевника</option><option>Легенды и озёра Кыргызстана</option><option>Весенние краски Кыргызстана</option><option>Внедорожная экспедиция 4×4</option><option>Экспедиция Фрирайд</option><option>Индивидуальный тур</option><option>Пока не знаю</option></select></label><label class=""><span>Даты поездки</span><input name="dates" type="text"></label><label class=""><span>Сколько путешественников</span><input name="people" type="number" placeholder="2" min="1" inputmode="numeric"></label><label class="wide"><span>Дополнительно</span><textarea name="msg" rows="4"></textarea></label></div>
 <div class="form-act"><button class="btn btn-teal" type="submit" name="via" value="wa">Отправить запрос</button><button class="btn btn-line" type="submit" name="via" value="mail">Отправить на почту</button></div>
 <p class="small">Заявка откроется в WhatsApp или в почте уже готовой к отправке. Обычно отвечаем в течение дня.</p>
 <div class="form-ok" role="status" hidden><b>Спасибо!</b> Заявка готова — осталось нажать «Отправить» в WhatsApp или в почте. Мы скоро ответим.</div>
@@ -597,10 +621,10 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 </main>
 <footer class="ftr">
 <div class="wrap ftr-in">
-<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Откройте Кыргызстан. Больше, чем путешествие.</p><p>Официальный туроператор в Кыргызстане с 2019 года.</p></div>
+<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Откройте Кыргызстан. Больше, чем путешествие.</p><p>Локальный туроператор в Кыргызстане с 2019 года.</p></div>
 <div class="ftr-col"><b>Разделы</b><a href="/omks-travel/ru/">Главная</a><a href="/omks-travel/ru/group-tours/">Групповые</a><a href="/omks-travel/ru/private-tours/">Индивидуальные</a><a href="/omks-travel/ru/destinations/">Места</a><a href="/omks-travel/ru/adventures/">Приключения</a><a href="/omks-travel/ru/about/">О нас</a><a href="/omks-travel/ru/journal/">Журнал</a></div>
 <div class="ftr-col"><b>Групповые туры 2027</b><a href="/omks-travel/ru/tours/nomads-trail/">Тропа кочевника</a><a href="/omks-travel/ru/tours/legends-lakes/">Легенды и озёра Кыргызстана</a><a href="/omks-travel/ru/tours/spring-colors/">Весенние краски Кыргызстана</a><a href="/omks-travel/ru/tours/offroad-4x4/">Внедорожная экспедиция 4×4</a><a href="/omks-travel/ru/tours/freeride/">Экспедиция Фрирайд</a></div>
-<div class="ftr-col"><b>Контакты</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>Instagram <span class="tbd">@…</span></span><span>Бишкек, Кыргызстан</span></div>
+<div class="ftr-col"><b>Контакты</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>ул. Анкара, 223, Бишкек, Кыргызстан</span><span class="small">ОсОО «ОМКС Тревел» · ИНН 01912202210204</span></div>
 </div>
 <div class="wrap ftr-legal">
 <span>© 2027 OMKS Travel. Все права защищены.</span>
@@ -627,7 +651,7 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   }
 
   // hero video: small file on phones, none if the user saves data or prefers less motion
-  var v = $('.hero-v')
+  var v = $('video.hero-v')
   if (v) {
     var saveData = navigator.connection && navigator.connection.saveData
     if (!saveData && !still) {

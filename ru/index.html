@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="preload" as="image" href="/omks-travel/video/hero-poster.webp" fetchpriority="high">
+
 <style>/* OMKS Travel — calm editorial travel style. Mobile-first. Brand: ivory/sand, ink, teal. */
 :root{--ivory:#F7F3EC;--sand:#EFE7DA;--sand2:#E6DCCB;--ink:#1E2A2B;--ink2:#2B3A3B;--mute:#5F6D6B;--teal:#4C8D7F;--teal-d:#2F6458;--teal-l:#E3EEEA;--card:#FFFDF9;--line:#E3DACB;--line2:#D6CBB8;--amber:#B7791F;--r:14px;--r-s:10px;--sh:0 1px 2px rgba(30,42,43,.04),0 8px 24px -12px rgba(30,42,43,.14);--sh-h:0 2px 4px rgba(30,42,43,.05),0 18px 40px -18px rgba(30,42,43,.28);--fh:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;--fb:"Fira Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--hh:64px;--ease:cubic-bezier(.2,.7,.2,1)}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -556,8 +556,31 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   .js .rv{opacity:1;transform:none}
   .hero-down{display:none}
 }
+/* stage 2 */
+.hero-over{font:600 clamp(11.5px,1.2vw,13px)/1.5 var(--fh);letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;opacity:.95;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.hero-over span{margin:0 8px;opacity:.7}
+.hero h1.h1-one{display:block;font-size:clamp(34px,5.6vw,68px);font-weight:800;letter-spacing:-.025em;line-height:1.05;max-width:900px}
+.eb-cta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;font:500 14.5px/1.4 var(--fh);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.eb-cta b{background:var(--amber);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.eb-cta:hover{background:rgba(255,255,255,.24)}
+.perks{list-style:none;display:grid;gap:14px;grid-template-columns:1fr;margin:0 0 36px;padding:0}
+.perks li{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;font:500 15px/1.4 var(--fh)}
+.perks .ico{flex:0 0 28px;width:28px;height:28px;color:var(--teal-d)}
+@media (min-width:720px){.perks{grid-template-columns:1fr 1fr}}
+@media (min-width:1080px){.perks{grid-template-columns:repeat(4,1fr)}}
+.day-ph{display:grid;gap:8px;grid-template-columns:repeat(2,1fr);margin:4px 0 14px}
+.day-ph.n1{grid-template-columns:1fr}.day-ph.n3{grid-template-columns:repeat(3,1fr)}
+.day-ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-s)}
+@media (max-width:560px){.day-ph.n3{grid-template-columns:1fr 1fr}.day-ph.n3 img:first-child{grid-column:1/-1}}
+.cards3{display:grid;gap:16px;grid-template-columns:1fr;margin:18px 0}
+@media (min-width:720px){.cards3{grid-template-columns:repeat(3,1fr)}}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mcard img,.mcard .ph-box{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:flex;align-items:center;justify-content:center;border-radius:0}
+.mcard h3{font-size:17px;margin:14px 16px 4px}
+.mcard p{margin:0 16px 16px}
+.founder p{font-size:17.5px;line-height:1.75;margin-bottom:16px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"OMKS Travel","slogan":"Откройте Кыргызстан. Больше, чем путешествие.","url":"https://omkstravel.com/","logo":"https://omkstravel.com/icon-512.png","image":"https://omkstravel.com/img/reviews-1600.webp","telephone":"+996 551 911 912","email":"omks.travel1@gmail.com","foundingDate":"2019","areaServed":"Kyrgyzstan","address":{"@type":"PostalAddress","addressLocality":"Bishkek","addressCountry":"KG"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"OMKS Travel","slogan":"Откройте Кыргызстан. Больше, чем путешествие.","url":"https://omkstravel.com/","logo":"https://omkstravel.com/icon-512.png","image":"https://omkstravel.com/img/reviews-1600.webp","telephone":"+996 551 911 912","email":"omks.travel1@gmail.com","foundingDate":"2019","areaServed":"Kyrgyzstan","legalName":"OMKS Travel LLC","taxID":"01912202210204","address":{"@type":"PostalAddress","streetAddress":"223 Ankara St","addressLocality":"Bishkek","addressCountry":"KG"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
@@ -573,18 +596,20 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 <main id="main">
 
 <section class="hero">
-<video class="hero-v" autoplay muted loop playsinline preload="metadata" poster="/omks-travel/video/hero-poster.webp" data-src-sm="/omks-travel/video/hero-720.mp4" data-src-lg="/omks-travel/video/hero-1080.mp4" aria-hidden="true"></video>
+<img class="hero-v" src="/omks-travel/img/home-hero-800.webp" srcset="/omks-travel/img/home-hero-800.webp 800w, /omks-travel/img/home-hero-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1000" fetchpriority="high" decoding="async">
 <div class="shade"></div>
 <div class="wrap hero-in">
-<h1><span class="h1-top">Откройте Кыргызстан</span><span class="h1-sub">Путешествие за пределы привычного.</span></h1>
-<p class="hero-lead">Нетронутая красота Центральной Азии — в путешествиях, которые создают местные эксперты.</p>
-<div class="act"><a class="btn btn-white" href="/omks-travel/ru/group-tours/">Наши путешествия</a><a class="btn btn-ghost-w" href="/omks-travel/ru/private-tours/#request">Спланировать поездку</a></div>
-<p class="hero-tag">Небольшие группы · Индивидуальные маршруты · Местная экспертиза</p>
+<p class="kicker kicker-l hero-kick">Локальный туроператор с 2019 года</p>
+<p class="hero-over">ONE MILLION KYRGYZ STORIES <span aria-hidden="true">•</span> ИСТОРИЯ #14,821</p>
+<h1 class="h1-one">Создай свою историю путешествия по Кыргызстану вместе с нами</h1>
+<p class="hero-lead">Кыргызское гостеприимство, природа Тянь-Шаня, дух и традиции кочевников.</p>
+<div class="act"><a class="btn btn-white" href="/omks-travel/ru/group-tours/">Групповые туры</a><a class="btn btn-ghost-w" href="/omks-travel/ru/private-tours/#request">Индивидуальный тур</a></div>
+<a class="eb-cta" href="/omks-travel/ru/group-tours/"><b>Early Bird</b> Забронируй сейчас по условиям Early Bird — туры 2027 →</a>
 </div>
 <a class="hero-down" href="#stats" aria-label="Вниз"></a>
 </section>
 
-<section class="stats" id="stats"><div class="wrap stats-in"><div class="stat rv"><b>2019</b><span>официальный туроператор с</span></div><div class="stat rv"><b>12</b><span>гостей максимум в групповом туре</span></div><div class="stat rv"><b><span class="tbd">…</span></b><span>путешественников</span></div><div class="stat rv"><b><span class="tbd">…</span></b><span>профессиональных гидов</span></div></div></section>
+<section class="stats" id="stats"><div class="wrap stats-in"><div class="stat rv"><b>2019</b><span>локальный туроператор с</span></div><div class="stat rv"><b>12</b><span>гостей максимум в групповом туре</span></div><div class="stat rv"><b>$300</b><span>депозит, чтобы закрепить место</span></div><div class="stat rv"><b>4★</b><span>отели, проверенные юрточные лагеря и гостевые дома</span></div></div></section>
 
 <section class="sec"><div class="wrap">
 <div class="shead rv"><p class="kicker">Приключения</p><h2>Выберите своё приключение</h2></div>
@@ -633,7 +658,7 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 
 <section class="sec"><div class="wrap">
 <div class="shead c rv"><p class="kicker">Почему OMKS</p><h2>Почему с нами</h2></div>
-<div class="why"><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/><path d="M16 8l-2.5 5.5L8 16l2.5-5.5z"/></svg><h3>Знание страны изнутри</h3><p>Мы — официальный туроператор из Бишкека, работающий с 2019 года. Мы знаем дороги, погоду и людей.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.8.2 5 2 5 5"/></svg><h3>Малые группы</h3><p>Не более 12 гостей, а на фрирайде — всего четыре райдера. Меньше толпы, больше внимания.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1L3.2 9.4l6.1-.8z"/></svg><h3>Комфорт и качество</h3><p>Отели 4★ в Бишкеке, проверенные гостевые дома и настоящие юртовые лагеря, трансферы на Mercedes-Benz Sprinter.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg><h3>Профессиональные гиды</h3><p>Каждую поездку ведут опытные гиды, которые подстраивают план под условия и состав группы.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg><h3>Индивидуальный подход</h3><p>Встреча и проводы в аэропорту, все трансферы и команда, которая отвечает на вопросы до поездки и во время неё.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20L12 4l9 16z"/><path d="M12 4v16"/><path d="M9 20l3-6 3 6"/></svg><h3>Настоящие впечатления</h3><p>Ночёвки в юртах, конные прогулки и встречи с местными семьями, а не их постановочная версия.</p></div></div>
+<div class="why"><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/><path d="M16 8l-2.5 5.5L8 16l2.5-5.5z"/></svg><h3>Знание страны изнутри</h3><p>Мы — официальный туроператор из Бишкека, работающий с 2019 года. Мы знаем дороги, погоду и людей.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.8.2 5 2 5 5"/></svg><h3>Малые группы</h3><p>Не более 12 гостей, а на фрирайде — всего четыре райдера. Меньше толпы, больше внимания.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1L3.2 9.4l6.1-.8z"/></svg><h3>Комфорт и качество</h3><p>Отели 4★ в Бишкеке, проверенные гостевые дома и настоящие юрточные лагеря, трансферы на Mercedes-Benz Sprinter.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg><h3>Профессиональные гиды</h3><p>Каждую поездку ведут опытные гиды, которые подстраивают план под условия и состав группы.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg><h3>Индивидуальный подход</h3><p>Встреча и проводы в аэропорту, все трансферы и команда, которая отвечает на вопросы до поездки и во время неё.</p></div><div class="why-i rv"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20L12 4l9 16z"/><path d="M12 4v16"/><path d="M9 20l3-6 3 6"/></svg><h3>Настоящие впечатления</h3><p>Ночёвки в юртах, конные прогулки и встречи с местными семьями, а не их постановочная версия.</p></div></div>
 </div></section>
 
 <section class="sec sec-dark"><div class="wrap">
@@ -647,17 +672,17 @@ body.menu-open .fab{opacity:0;pointer-events:none}
 </div></section>
 
 <section class="cta" style="--bg:url('/omks-travel/img/contact-1600.webp')"><div class="shade"></div><div class="wrap cta-in rv">
-<h2>Ваше следующее приключение начинается здесь.</h2>
-<p>Расскажите, о каком путешествии вы мечтаете, — и мы поможем сделать его незабываемым.</p>
-<div class="act"><a class="btn btn-white" href="/omks-travel/ru/private-tours/#request">Спланировать поездку</a><a class="btn btn-ghost-w" href="/omks-travel/ru/contact/">Связаться с нами</a></div>
+<h2>Забронируй сейчас по условиям Early Bird</h2>
+<p>Цена Early Bird — для первых гостей на каждую дату групповых туров 2027. Депозит $300 закрепляет место.</p>
+<div class="act"><a class="btn btn-white" href="/omks-travel/ru/group-tours/">Забронировать</a><a class="btn btn-ghost-w" href="/omks-travel/ru/contact/">Связаться с нами</a></div>
 </div></section>
 </main>
 <footer class="ftr">
 <div class="wrap ftr-in">
-<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Откройте Кыргызстан. Больше, чем путешествие.</p><p>Официальный туроператор в Кыргызстане с 2019 года.</p></div>
+<div class="ftr-brand"><img src="/omks-travel/img/logo-vertical-white.png" alt="OMKS Travel" width="120" height="125" loading="lazy"><p class="ftr-slogan">Откройте Кыргызстан. Больше, чем путешествие.</p><p>Локальный туроператор в Кыргызстане с 2019 года.</p></div>
 <div class="ftr-col"><b>Разделы</b><a href="/omks-travel/ru/">Главная</a><a href="/omks-travel/ru/group-tours/">Групповые</a><a href="/omks-travel/ru/private-tours/">Индивидуальные</a><a href="/omks-travel/ru/destinations/">Места</a><a href="/omks-travel/ru/adventures/">Приключения</a><a href="/omks-travel/ru/about/">О нас</a><a href="/omks-travel/ru/journal/">Журнал</a></div>
 <div class="ftr-col"><b>Групповые туры 2027</b><a href="/omks-travel/ru/tours/nomads-trail/">Тропа кочевника</a><a href="/omks-travel/ru/tours/legends-lakes/">Легенды и озёра Кыргызстана</a><a href="/omks-travel/ru/tours/spring-colors/">Весенние краски Кыргызстана</a><a href="/omks-travel/ru/tours/offroad-4x4/">Внедорожная экспедиция 4×4</a><a href="/omks-travel/ru/tours/freeride/">Экспедиция Фрирайд</a></div>
-<div class="ftr-col"><b>Контакты</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>Instagram <span class="tbd">@…</span></span><span>Бишкек, Кыргызстан</span></div>
+<div class="ftr-col"><b>Контакты</b><a href="https://wa.me/996551911912" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+996551911912">+996 551 911 912</a><a href="mailto:omks.travel1@gmail.com">omks.travel1@gmail.com</a><span>ул. Анкара, 223, Бишкек, Кыргызстан</span><span class="small">ОсОО «ОМКС Тревел» · ИНН 01912202210204</span></div>
 </div>
 <div class="wrap ftr-legal">
 <span>© 2027 OMKS Travel. Все права защищены.</span>
@@ -684,7 +709,7 @@ body.menu-open .fab{opacity:0;pointer-events:none}
   }
 
   // hero video: small file on phones, none if the user saves data or prefers less motion
-  var v = $('.hero-v')
+  var v = $('video.hero-v')
   if (v) {
     var saveData = navigator.connection && navigator.connection.saveData
     if (!saveData && !still) {
